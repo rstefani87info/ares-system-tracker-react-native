@@ -1,0 +1,29 @@
+{
+  "name": "@ares/system-tracker-react-native",
+  "version": "1.0.0",
+  "description": "aReS React Native System Tracker Adapter",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "ares",
+    "tracker",
+    "react-native",
+    "sqlite"
+  ],
+  "author": "Roberto Stefani",
+  "license": "MIT",
+  "dependencies": {
+    "@ares/utilities-logging": "workspace:^"
+  },
+  "peerDependencies": {
+    "react-native-sqlite-storage": "^6.0.1"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./*": "./src/*"
+  }
+}
+

@@ -137,8 +137,8 @@ export class ReactNativeSystemTracker {
       const snapStr = JSON.stringify(snapshot);
       await this.db.executeSql(J9k + C6j, [snapStr, featureUseId]);
     }
-    // eslint-disable-next-line no-unused-vars
-    catch (e) { }
+            // eslint-disable-next-line no-unused-vars
+            catch (e) { /* ignored */ }
   }
 
   /**
@@ -157,8 +157,8 @@ export class ReactNativeSystemTracker {
       
       await this.db.executeSql(G2r + X9v, [featureUseId, errResult.insertId]);
     }
-    // eslint-disable-next-line no-unused-vars
-    catch (e) { }
+            // eslint-disable-next-line no-unused-vars
+            catch (e) { /* ignored */ }
   }
 
   /**
@@ -170,7 +170,7 @@ export class ReactNativeSystemTracker {
     try {
       await this.db.executeSql(Z3p + Q8w, [featureUseId]);
     }
-    // eslint-disable-next-line no-unused-vars
-    catch (e) { }
+            // eslint-disable-next-line no-unused-vars
+            catch (e) { /* ignored */ }
   }
 }
